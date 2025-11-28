@@ -1,0 +1,2888 @@
+// Translation data for major Indian languages
+  const translations = {
+    english: {
+      appName: 'Seedify',
+      tagline: 'Shaping the Future of Agriculture in Technology',
+      home: 'Home',
+      browseSeed: 'Browse Seeds',
+      compare: 'Compare',
+      cart: 'Cart',
+      sellSeeds: 'Sell Seeds',
+      smartPlatform: 'A smart platform connecting farmers with quality seeds. Easy access, real-time updates, and transparent pricing.',
+      browseSeeds: 'Browse Seeds',
+      problemsSolved: 'Problems We Solve',
+      solutions: 'Our Solutions',
+      platformFeatures: 'Platform Features',
+      ourImpact: 'Our Impact',
+      search: 'Search seeds by name or variety...',
+      allRegions: 'All Regions',
+      view: 'View',
+      contact: 'Contact',
+      contactSeller: 'Contact Seller',
+      addToCart: 'Add to Cart',
+      viewContactDetails: 'View Contact Details',
+      rating: 'Rating',
+      reviews: 'reviews',
+      quality: 'Quality',
+      germination: 'Germination',
+      available: 'Available',
+      perKg: 'per kg',
+      seedDetails: 'Seed Details',
+      sellerInfo: 'Seller Information',
+      memberSince: 'Member since',
+      verifiedSeller: 'Verified Seller',
+      backToBrowse: 'Back to Browse',
+      noSeeds: 'No seeds found matching your criteria',
+      compareSeeds: 'Compare Seeds',
+      remove: 'Remove',
+      price: 'Price',
+      region: 'Region',
+      variety: 'Variety',
+      seller: 'Seller',
+      quantity: 'Quantity',
+      shoppingCart: 'Shopping Cart',
+      cartEmpty: 'Your cart is empty',
+      orderSummary: 'Order Summary',
+      items: 'Items',
+      platformFee: 'Platform Fee',
+      total: 'Total',
+      checkout: 'Proceed to Checkout',
+      verifiedContact: 'Verified Contact Information',
+      phoneNumber: 'Phone Number',
+      emailAddress: 'Email Address',
+      location: 'Location',
+      sendMessage: 'Send a Message',
+      sendWhatsApp: 'Send Message via WhatsApp',
+      trustSafety: 'Trust & Safety Tips',
+      selectLanguage: 'Select Language',
+      addNewSeed: 'Add New Seed',
+      listYourSeeds: 'List Your Seeds',
+      seedName: 'Seed Name',
+      seedVariety: 'Seed Variety',
+      pricePerKg: 'Price per kg (₹)',
+      availableQuantity: 'Available Quantity',
+      germinationRate: 'Germination Rate (%)',
+      seedDescription: 'Seed Description',
+      yourName: 'Your Name',
+      yourPhone: 'Your Phone Number',
+      yourEmail: 'Your Email',
+      yourAddress: 'Your Address',
+      selectEmoji: 'Select Emoji',
+      submitSeed: 'Submit Seed Listing',
+      cancel: 'Cancel',
+      myListings: 'My Listings',
+      editListing: 'Edit',
+      deleteListing: 'Delete'
+    },
+    hindi: {
+      appName: 'सीडिफाई',
+      tagline: 'प्रौद्योगिकी में कृषि के भविष्य को आकार देना',
+      home: 'होम',
+      browseSeed: 'बीज ब्राउज़ करें',
+      compare: 'तुलना करें',
+      cart: 'कार्ट',
+      sellSeeds: 'बीज बेचें',
+      smartPlatform: 'एक स्मार्ट प्लेटफॉर्म जो किसानों को गुणवत्ता वाले बीजों से जोड़ता है। आसान पहुंच, वास्तविक समय अपडेट और पारदर्शी मूल्य निर्धारण।',
+      browseSeeds: 'बीज ब्राउज़ करें',
+      problemsSolved: 'हम जो समस्याएं हल करते हैं',
+      solutions: 'हमारे समाधान',
+      platformFeatures: 'प्लेटफॉर्म की विशेषताएं',
+      ourImpact: 'हमारा प्रभाव',
+      search: 'नाम या किस्म से बीज खोजें...',
+      allRegions: 'सभी क्षेत्र',
+      view: 'देखें',
+      contact: 'संपर्क करें',
+      contactSeller: 'विक्रेता से संपर्क करें',
+      addToCart: 'कार्ट में जोड़ें',
+      viewContactDetails: 'संपर्क विवरण देखें',
+      rating: 'रेटिंग',
+      reviews: 'समीक्षाएं',
+      quality: 'गुणवत्ता',
+      germination: 'अंकुरण',
+      available: 'उपलब्ध',
+      perKg: 'प्रति किलो',
+      seedDetails: 'बीज विवरण',
+      sellerInfo: 'विक्रेता जानकारी',
+      memberSince: 'सदस्य बने',
+      verifiedSeller: 'सत्यापित विक्रेता',
+      backToBrowse: 'ब्राउज़ पर वापस जाएं',
+      noSeeds: 'आपके मानदंड से मेल खाने वाले कोई बीज नहीं मिले',
+      compareSeeds: 'बीजों की तुलना करें',
+      remove: 'हटाएं',
+      price: 'मूल्य',
+      region: 'क्षेत्र',
+      variety: 'किस्म',
+      seller: 'विक्रेता',
+      quantity: 'मात्रा',
+      shoppingCart: 'शॉपिंग कार्ट',
+      cartEmpty: 'आपकी कार्ट खाली है',
+      orderSummary: 'ऑर्डर सारांश',
+      items: 'आइटम',
+      platformFee: 'प्लेटफॉर्म शुल्क',
+      total: 'कुल',
+      checkout: 'चेकआउट करें',
+      verifiedContact: 'सत्यापित संपर्क जानकारी',
+      phoneNumber: 'फोन नंबर',
+      emailAddress: 'ईमेल पता',
+      location: 'स्थान',
+      sendMessage: 'संदेश भेजें',
+      sendWhatsApp: 'व्हाट्सएप के माध्यम से संदेश भेजें',
+      trustSafety: 'विश्वास और सुरक्षा सुझाव',
+      selectLanguage: 'भाषा चुनें',
+      addNewSeed: 'नया बीज जोड़ें',
+      listYourSeeds: 'अपने बीज सूचीबद्ध करें',
+      seedName: 'बीज का नाम',
+      seedVariety: 'बीज की किस्म',
+      pricePerKg: 'मूल्य प्रति किलो (₹)',
+      availableQuantity: 'उपलब्ध मात्रा',
+      germinationRate: 'अंकुरण दर (%)',
+      seedDescription: 'बीज विवरण',
+      yourName: 'आपका नाम',
+      yourPhone: 'आपका फोन नंबर',
+      yourEmail: 'आपका ईमेल',
+      yourAddress: 'आपका पता',
+      selectEmoji: 'इमोजी चुनें',
+      submitSeed: 'बीज सूची जमा करें',
+      cancel: 'रद्द करें',
+      myListings: 'मेरी सूचियाँ',
+      editListing: 'संपादित करें',
+      deleteListing: 'हटाएं'
+    },
+    tamil: {
+      appName: 'சீடிஃபை',
+      tagline: 'தொழில்நுட்பத்தில் விவசாயத்தின் எதிர்காலத்தை வடிவமைத்தல்',
+      home: 'முகப்பு',
+      browseSeed: 'விதைகளை உலாவுக',
+      compare: 'ஒப்பிடுக',
+      cart: 'கூடை',
+      sellSeeds: 'விதைகளை விற்கவும்',
+      smartPlatform: 'தரமான விதைகளுடன் விவசாயிகளை இணைக்கும் ஸ்மார்ட் தளம். எளிதான அணுகல், நேரடி புதுப்பிப்புகள் மற்றும் வெளிப்படையான விலை நிர்ணயம்.',
+      browseSeeds: 'விதைகளை உலாவுக',
+      problemsSolved: 'நாம் தீர்க்கும் பிரச்சனைகள்',
+      solutions: 'எங்கள் தீர்வுகள்',
+      platformFeatures: 'தள அம்சங்கள்',
+      ourImpact: 'எங்கள் தாக்கம்',
+      search: 'பெயர் அல்லது வகை மூலம் விதைகளை தேடுங்கள்...',
+      allRegions: 'அனைத்து பகுதிகள்',
+      view: 'பார்க்க',
+      contact: 'தொடர்பு',
+      contactSeller: 'விற்பனையாளரை தொடர்பு கொள்ளுங்கள்',
+      addToCart: 'கூடையில் சேர்க்கவும்',
+      viewContactDetails: 'தொடர்பு விவரங்களைக் காண்க',
+      rating: 'மதிப்பீடு',
+      reviews: 'விமர்சனங்கள்',
+      quality: 'தரம்',
+      germination: 'முளைப்பு',
+      available: 'கிடைக்கும்',
+      perKg: 'ஒரு கிலோ',
+      seedDetails: 'விதை விவரங்கள்',
+      sellerInfo: 'விற்பனையாளர் தகவல்',
+      memberSince: 'உறுப்பினராக',
+      verifiedSeller: 'சரிபார்க்கப்பட்ட விற்பனையாளர்',
+      backToBrowse: 'உலாவுதலுக்குத் திரும்பு',
+      noSeeds: 'உங்கள் விதிமுறைகளுக்குப் பொருந்தும் விதைகள் எதுவும் இல்லை',
+      compareSeeds: 'விதைகளை ஒப்பிடுக',
+      remove: 'அகற்று',
+      price: 'விலை',
+      region: 'பகுதி',
+      variety: 'வகை',
+      seller: 'விற்பனையாளர்',
+      quantity: 'அளவு',
+      shoppingCart: 'கொள்முதல் கூடை',
+      cartEmpty: 'உங்கள் கூடை காலியாக உள்ளது',
+      orderSummary: 'ஆர்டர் சுருக்கம்',
+      items: 'பொருட்கள்',
+      platformFee: 'தள கட்டணம்',
+      total: 'மொத்தம்',
+      checkout: 'செக்அவுட்',
+      verifiedContact: 'சரிபார்க்கப்பட்ட தொடர்பு தகவல்',
+      phoneNumber: 'தொலைபேசி எண்',
+      emailAddress: 'மின்னஞ்சல் முகவரி',
+      location: 'இடம்',
+      sendMessage: 'செய்தி அனுப்பு',
+      sendWhatsApp: 'வாட்ஸ்அப் மூலம் செய்தி அனுப்பு',
+      trustSafety: 'நம்பிக்கை மற்றும் பாதுகாப்பு குறிப்புகள்',
+      selectLanguage: 'மொழியைத் தேர்ந்தெடுக்கவும்',
+      addNewSeed: 'புதிய விதையைச் சேர்க்கவும்',
+      listYourSeeds: 'உங்கள் விதைகளைப் பட்டியலிடுங்கள்',
+      seedName: 'விதை பெயர்',
+      seedVariety: 'விதை வகை',
+      pricePerKg: 'விலை ஒரு கிலோ (₹)',
+      availableQuantity: 'கிடைக்கும் அளவு',
+      germinationRate: 'முளைப்பு விகிதம் (%)',
+      seedDescription: 'விதை விவரம்',
+      yourName: 'உங்கள் பெயர்',
+      yourPhone: 'உங்கள் தொலைபேசி எண்',
+      yourEmail: 'உங்கள் மின்னஞ்சல்',
+      yourAddress: 'உங்கள் முகவரி',
+      selectEmoji: 'இமோஜியைத் தேர்ந்தெடுக்கவும்',
+      submitSeed: 'விதை பட்டியலைச் சமர்ப்பிக்கவும்',
+      cancel: 'ரத்துசெய்',
+      myListings: 'எனது பட்டியல்கள்',
+      editListing: 'திருத்து',
+      deleteListing: 'நீக்கு'
+    }
+  };import React, { useState, useMemo } from 'react';
+import { Search, MapPin, Star, TrendingUp, Filter, ShoppingCart, Eye, Users, ChevronDown, CheckCircle, ArrowRight, Sprout, DollarSign, Package, Phone, Mail, MessageCircle, MapPinned, X, Shield, Globe } from 'lucide-react';
+
+const SeedifyApp = () => {
+  const [activeTab, setActiveTab] = useState('home');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedRegion, setSelectedRegion] = useState('all');
+  const [selectedSeed, setSelectedSeed] = useState(null);
+  const [compareList, setCompareList] = useState([]);
+  const [cartItems, setCartItems] = useState([]);
+  const [showContactModal, setShowContactModal] = useState(false);
+  const [contactMessage, setContactMessage] = useState('');
+  const [currentLanguage, setCurrentLanguage] = useState('english');
+  const [showLanguageMenu, setShowLanguageMenu] = useState(false);
+  const [userSeeds, setUserSeeds] = useState([]);
+  const [showAddSeedForm, setShowAddSeedForm] = useState(false);
+  const [editingSeedId, setEditingSeedId] = useState(null);
+  const [newSeed, setNewSeed] = useState({
+    name: '',
+    variety: 'Hybrid',
+    price: '',
+    region: 'Tamil Nadu',
+    seller: '',
+    quantity: '',
+    quality: 'Premium',
+    germination: '',
+    description: '',
+    image: '🌱',
+    rating: 0,
+    reviews: 0,
+    sellerDetails: {
+      name: '',
+      phone: '',
+      email: '',
+      address: '',
+      verified: true,
+      memberSince: new Date().getFullYear().toString(),
+      totalSales: 0
+    }
+  });
+
+  // Mock seed data - Comprehensive list covering all Indian states
+  const seedData = [
+    // Tamil Nadu
+    {
+      id: 1,
+      name: 'BT Cotton Seeds',
+      variety: 'Hybrid',
+      price: 850,
+      region: 'Tamil Nadu',
+      seller: 'Ravi Kumar',
+      rating: 4.5,
+      reviews: 127,
+      quantity: '500 kg',
+      quality: 'Premium',
+      germination: '95%',
+      description: 'High-yield BT cotton seeds with excellent pest resistance',
+      image: '🌱',
+      sellerDetails: {
+        name: 'Ravi Kumar',
+        phone: '+91 98765 43210',
+        email: 'ravi.kumar@farmconnect.in',
+        address: 'Coimbatore, Tamil Nadu',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 156
+      }
+    },
+    {
+      id: 2,
+      name: 'Maize Seeds',
+      variety: 'Hybrid',
+      price: 380,
+      region: 'Tamil Nadu',
+      seller: 'Venkat Reddy',
+      rating: 4.4,
+      reviews: 178,
+      quantity: '800 kg',
+      quality: 'Premium',
+      germination: '94%',
+      description: 'Sweet corn variety suitable for all seasons',
+      image: '🌽',
+      sellerDetails: {
+        name: 'Venkat Reddy',
+        phone: '+91 98567 23456',
+        email: 'venkat.reddy@cornseeds.in',
+        address: 'Salem, Tamil Nadu',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 234
+      }
+    },
+    // Karnataka
+    {
+      id: 3,
+      name: 'Paddy Seeds (IR-64)',
+      variety: 'Hybrid',
+      price: 450,
+      region: 'Karnataka',
+      seller: 'Suresh Patil',
+      rating: 4.7,
+      reviews: 203,
+      quantity: '1000 kg',
+      quality: 'Premium',
+      germination: '98%',
+      description: 'High-quality paddy seeds suitable for irrigated lands',
+      image: '🌾',
+      sellerDetails: {
+        name: 'Suresh Patil',
+        phone: '+91 98234 56789',
+        email: 'suresh.patil@seedmart.in',
+        address: 'Mysore, Karnataka',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 243
+      }
+    },
+    {
+      id: 4,
+      name: 'Ragi Seeds (Finger Millet)',
+      variety: 'Traditional',
+      price: 280,
+      region: 'Karnataka',
+      seller: 'Manjunath Gowda',
+      rating: 4.6,
+      reviews: 145,
+      quantity: '600 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Nutritious finger millet seeds, drought resistant',
+      image: '🌾',
+      sellerDetails: {
+        name: 'Manjunath Gowda',
+        phone: '+91 98765 98765',
+        email: 'manju.gowda@millets.in',
+        address: 'Mandya, Karnataka',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 189
+      }
+    },
+    // Punjab
+    {
+      id: 5,
+      name: 'Wheat Seeds (HD-2967)',
+      variety: 'Traditional',
+      price: 320,
+      region: 'Punjab',
+      seller: 'Harpreet Singh',
+      rating: 4.3,
+      reviews: 156,
+      quantity: '750 kg',
+      quality: 'Standard',
+      germination: '92%',
+      description: 'Drought-resistant wheat variety with good yield',
+      image: '🌾',
+      sellerDetails: {
+        name: 'Harpreet Singh',
+        phone: '+91 98145 67890',
+        email: 'harpreet.singh@agriseed.in',
+        address: 'Ludhiana, Punjab',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 198
+      }
+    },
+    {
+      id: 6,
+      name: 'Basmati Rice Seeds',
+      variety: 'Premium',
+      price: 890,
+      region: 'Punjab',
+      seller: 'Gurpreet Kaur',
+      rating: 4.9,
+      reviews: 267,
+      quantity: '400 kg',
+      quality: 'Premium',
+      germination: '97%',
+      description: 'Authentic Basmati rice seeds with aromatic grains',
+      image: '🌾',
+      sellerDetails: {
+        name: 'Gurpreet Kaur',
+        phone: '+91 98765 11111',
+        email: 'gurpreet@basmati.in',
+        address: 'Amritsar, Punjab',
+        verified: true,
+        memberSince: '2019',
+        totalSales: 312
+      }
+    },
+    // Maharashtra
+    {
+      id: 7,
+      name: 'Tomato Seeds (Hybrid)',
+      variety: 'Hybrid',
+      price: 1200,
+      region: 'Maharashtra',
+      seller: 'Amit Deshmukh',
+      rating: 4.8,
+      reviews: 89,
+      quantity: '50 kg',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'High-yield tomato seeds with disease resistance',
+      image: '🍅',
+      sellerDetails: {
+        name: 'Amit Deshmukh',
+        phone: '+91 98456 12345',
+        email: 'amit.d@vegseeds.in',
+        address: 'Nashik, Maharashtra',
+        verified: true,
+        memberSince: '2023',
+        totalSales: 87
+      }
+    },
+    {
+      id: 8,
+      name: 'Onion Seeds',
+      variety: 'Hybrid',
+      price: 2500,
+      region: 'Maharashtra',
+      seller: 'Prakash Jadhav',
+      rating: 4.5,
+      reviews: 134,
+      quantity: '25 kg',
+      quality: 'Premium',
+      germination: '95%',
+      description: 'Red onion variety with excellent storage quality',
+      image: '🧅',
+      sellerDetails: {
+        name: 'Prakash Jadhav',
+        phone: '+91 98765 22222',
+        email: 'prakash@onionseeds.in',
+        address: 'Pune, Maharashtra',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 167
+      }
+    },
+    // Andhra Pradesh
+    {
+      id: 9,
+      name: 'Chilli Seeds',
+      variety: 'Hybrid',
+      price: 950,
+      region: 'Andhra Pradesh',
+      seller: 'Lakshmi Naidu',
+      rating: 4.6,
+      reviews: 142,
+      quantity: '100 kg',
+      quality: 'Premium',
+      germination: '97%',
+      description: 'Hot chilli variety with high commercial value',
+      image: '🌶️',
+      sellerDetails: {
+        name: 'Lakshmi Naidu',
+        phone: '+91 98678 34567',
+        email: 'lakshmi.naidu@spiceseeds.in',
+        address: 'Guntur, Andhra Pradesh',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 176
+      }
+    },
+    {
+      id: 10,
+      name: 'Turmeric Rhizomes',
+      variety: 'Traditional',
+      price: 650,
+      region: 'Andhra Pradesh',
+      seller: 'Ramesh Reddy',
+      rating: 4.7,
+      reviews: 98,
+      quantity: '300 kg',
+      quality: 'Premium',
+      germination: '91%',
+      description: 'High curcumin content turmeric variety',
+      image: '🟡',
+      sellerDetails: {
+        name: 'Ramesh Reddy',
+        phone: '+91 98765 33333',
+        email: 'ramesh@spices.in',
+        address: 'Nizamabad, Andhra Pradesh',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 145
+      }
+    },
+    // Gujarat
+    {
+      id: 11,
+      name: 'Groundnut Seeds',
+      variety: 'Hybrid',
+      price: 420,
+      region: 'Gujarat',
+      seller: 'Jayesh Patel',
+      rating: 4.4,
+      reviews: 187,
+      quantity: '900 kg',
+      quality: 'Premium',
+      germination: '94%',
+      description: 'High oil content groundnut variety',
+      image: '🥜',
+      sellerDetails: {
+        name: 'Jayesh Patel',
+        phone: '+91 98765 44444',
+        email: 'jayesh@groundnut.in',
+        address: 'Rajkot, Gujarat',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 221
+      }
+    },
+    {
+      id: 12,
+      name: 'Cotton Seeds (Bt)',
+      variety: 'Hybrid',
+      price: 780,
+      region: 'Gujarat',
+      seller: 'Kiran Modi',
+      rating: 4.6,
+      reviews: 156,
+      quantity: '550 kg',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'Bollworm resistant cotton with high yield',
+      image: '🌱',
+      sellerDetails: {
+        name: 'Kiran Modi',
+        phone: '+91 98765 55555',
+        email: 'kiran@cottonseeds.in',
+        address: 'Ahmedabad, Gujarat',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 198
+      }
+    },
+    // Rajasthan
+    {
+      id: 13,
+      name: 'Bajra Seeds (Pearl Millet)',
+      variety: 'Hybrid',
+      price: 290,
+      region: 'Rajasthan',
+      seller: 'Mahendra Singh',
+      rating: 4.5,
+      reviews: 143,
+      quantity: '700 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Drought-tolerant pearl millet for arid regions',
+      image: '🌾',
+      sellerDetails: {
+        name: 'Mahendra Singh',
+        phone: '+91 98765 66666',
+        email: 'mahendra@millets.in',
+        address: 'Jodhpur, Rajasthan',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 176
+      }
+    },
+    {
+      id: 14,
+      name: 'Mustard Seeds',
+      variety: 'Traditional',
+      price: 340,
+      region: 'Rajasthan',
+      seller: 'Geeta Sharma',
+      rating: 4.3,
+      reviews: 112,
+      quantity: '650 kg',
+      quality: 'Standard',
+      germination: '91%',
+      description: 'High oil yielding mustard variety',
+      image: '🌼',
+      sellerDetails: {
+        name: 'Geeta Sharma',
+        phone: '+91 98765 77777',
+        email: 'geeta@oilseeds.in',
+        address: 'Bharatpur, Rajasthan',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 134
+      }
+    },
+    // Uttar Pradesh
+    {
+      id: 15,
+      name: 'Sugarcane Setts',
+      variety: 'Traditional',
+      price: 180,
+      region: 'Uttar Pradesh',
+      seller: 'Ramkumar Yadav',
+      rating: 4.6,
+      reviews: 234,
+      quantity: '2000 kg',
+      quality: 'Premium',
+      germination: '89%',
+      description: 'High sugar content sugarcane variety',
+      image: '🎋',
+      sellerDetails: {
+        name: 'Ramkumar Yadav',
+        phone: '+91 98765 88888',
+        email: 'ramkumar@sugarcane.in',
+        address: 'Lucknow, Uttar Pradesh',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 289
+      }
+    },
+    {
+      id: 16,
+      name: 'Potato Seeds',
+      variety: 'Hybrid',
+      price: 850,
+      region: 'Uttar Pradesh',
+      seller: 'Sunita Verma',
+      rating: 4.7,
+      reviews: 167,
+      quantity: '400 kg',
+      quality: 'Premium',
+      germination: '95%',
+      description: 'Disease-resistant potato variety',
+      image: '🥔',
+      sellerDetails: {
+        name: 'Sunita Verma',
+        phone: '+91 98765 99999',
+        email: 'sunita@vegetables.in',
+        address: 'Agra, Uttar Pradesh',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 198
+      }
+    },
+    // West Bengal
+    {
+      id: 17,
+      name: 'Jute Seeds',
+      variety: 'Traditional',
+      price: 220,
+      region: 'West Bengal',
+      seller: 'Debashish Das',
+      rating: 4.4,
+      reviews: 156,
+      quantity: '800 kg',
+      quality: 'Standard',
+      germination: '92%',
+      description: 'Golden fiber jute seeds with high yield',
+      image: '🌿',
+      sellerDetails: {
+        name: 'Debashish Das',
+        phone: '+91 98765 10101',
+        email: 'debashish@jute.in',
+        address: 'Kolkata, West Bengal',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 187
+      }
+    },
+    {
+      id: 18,
+      name: 'Brinjal Seeds (Eggplant)',
+      variety: 'Hybrid',
+      price: 1100,
+      region: 'West Bengal',
+      seller: 'Anita Mukherjee',
+      rating: 4.8,
+      reviews: 124,
+      quantity: '60 kg',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'Long purple variety with excellent taste',
+      image: '🍆',
+      sellerDetails: {
+        name: 'Anita Mukherjee',
+        phone: '+91 98765 10102',
+        email: 'anita@vegseeds.in',
+        address: 'Howrah, West Bengal',
+        verified: true,
+        memberSince: '2023',
+        totalSales: 142
+      }
+    },
+    // Madhya Pradesh
+    {
+      id: 19,
+      name: 'Soybean Seeds',
+      variety: 'Hybrid',
+      price: 380,
+      region: 'Madhya Pradesh',
+      seller: 'Vikram Chouhan',
+      rating: 4.5,
+      reviews: 198,
+      quantity: '1200 kg',
+      quality: 'Premium',
+      germination: '94%',
+      description: 'High protein content soybean variety',
+      image: '🫘',
+      sellerDetails: {
+        name: 'Vikram Chouhan',
+        phone: '+91 98765 10103',
+        email: 'vikram@soybean.in',
+        address: 'Indore, Madhya Pradesh',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 256
+      }
+    },
+    {
+      id: 20,
+      name: 'Chickpea Seeds (Chana)',
+      variety: 'Traditional',
+      price: 450,
+      region: 'Madhya Pradesh',
+      seller: 'Meena Thakur',
+      rating: 4.6,
+      reviews: 176,
+      quantity: '850 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Kabuli chana variety with large grains',
+      image: '🫘',
+      sellerDetails: {
+        name: 'Meena Thakur',
+        phone: '+91 98765 10104',
+        email: 'meena@pulses.in',
+        address: 'Bhopal, Madhya Pradesh',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 209
+      }
+    },
+    // Bihar
+    {
+      id: 21,
+      name: 'Lentil Seeds (Masoor)',
+      variety: 'Traditional',
+      price: 520,
+      region: 'Bihar',
+      seller: 'Rajesh Kumar',
+      rating: 4.4,
+      reviews: 134,
+      quantity: '600 kg',
+      quality: 'Premium',
+      germination: '92%',
+      description: 'Red lentils with quick cooking properties',
+      image: '🫘',
+      sellerDetails: {
+        name: 'Rajesh Kumar',
+        phone: '+91 98765 10105',
+        email: 'rajesh@pulses.in',
+        address: 'Patna, Bihar',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 167
+      }
+    },
+    {
+      id: 22,
+      name: 'Litchi Seeds',
+      variety: 'Traditional',
+      price: 3500,
+      region: 'Bihar',
+      seller: 'Priya Singh',
+      rating: 4.7,
+      reviews: 89,
+      quantity: '50 kg',
+      quality: 'Premium',
+      germination: '88%',
+      description: 'Sweet Shahi litchi variety',
+      image: '🍇',
+      sellerDetails: {
+        name: 'Priya Singh',
+        phone: '+91 98765 10106',
+        email: 'priya@fruitseeds.in',
+        address: 'Muzaffarpur, Bihar',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 123
+      }
+    },
+    // Haryana
+    {
+      id: 23,
+      name: 'Sunflower Seeds',
+      variety: 'Hybrid',
+      price: 480,
+      region: 'Haryana',
+      seller: 'Sunil Malik',
+      rating: 4.5,
+      reviews: 145,
+      quantity: '700 kg',
+      quality: 'Premium',
+      germination: '95%',
+      description: 'High oil content sunflower hybrid',
+      image: '🌻',
+      sellerDetails: {
+        name: 'Sunil Malik',
+        phone: '+91 98765 10107',
+        email: 'sunil@oilseeds.in',
+        address: 'Karnal, Haryana',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 178
+      }
+    },
+    {
+      id: 24,
+      name: 'Carrot Seeds',
+      variety: 'Hybrid',
+      price: 2800,
+      region: 'Haryana',
+      seller: 'Kavita Rana',
+      rating: 4.6,
+      reviews: 112,
+      quantity: '40 kg',
+      quality: 'Premium',
+      germination: '94%',
+      description: 'Red sweet carrot variety',
+      image: '🥕',
+      sellerDetails: {
+        name: 'Kavita Rana',
+        phone: '+91 98765 10108',
+        email: 'kavita@vegseeds.in',
+        address: 'Panipat, Haryana',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 134
+      }
+    },
+    // Kerala
+    {
+      id: 25,
+      name: 'Coconut Seedlings',
+      variety: 'Hybrid',
+      price: 150,
+      region: 'Kerala',
+      seller: 'Krishnan Nair',
+      rating: 4.8,
+      reviews: 234,
+      quantity: '500 units',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'Dwarf coconut variety with early bearing',
+      image: '🥥',
+      sellerDetails: {
+        name: 'Krishnan Nair',
+        phone: '+91 98765 10109',
+        email: 'krishnan@coconut.in',
+        address: 'Thiruvananthapuram, Kerala',
+        verified: true,
+        memberSince: '2019',
+        totalSales: 345
+      }
+    },
+    {
+      id: 26,
+      name: 'Cardamom Seeds',
+      variety: 'Traditional',
+      price: 5500,
+      region: 'Kerala',
+      seller: 'Suma Menon',
+      rating: 4.9,
+      reviews: 167,
+      quantity: '30 kg',
+      quality: 'Premium',
+      germination: '90%',
+      description: 'Aromatic Malabar cardamom variety',
+      image: '🌿',
+      sellerDetails: {
+        name: 'Suma Menon',
+        phone: '+91 98765 10110',
+        email: 'suma@spices.in',
+        address: 'Idukki, Kerala',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 189
+      }
+    },
+    // Assam
+    {
+      id: 27,
+      name: 'Tea Seeds',
+      variety: 'Traditional',
+      price: 4200,
+      region: 'Assam',
+      seller: 'Ranjan Bora',
+      rating: 4.7,
+      reviews: 98,
+      quantity: '100 kg',
+      quality: 'Premium',
+      germination: '87%',
+      description: 'Assam tea variety with strong flavor',
+      image: '🍃',
+      sellerDetails: {
+        name: 'Ranjan Bora',
+        phone: '+91 98765 10111',
+        email: 'ranjan@tea.in',
+        address: 'Dibrugarh, Assam',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 145
+      }
+    },
+    {
+      id: 28,
+      name: 'Ginger Rhizomes',
+      variety: 'Traditional',
+      price: 680,
+      region: 'Assam',
+      seller: 'Mamoni Gogoi',
+      rating: 4.5,
+      reviews: 123,
+      quantity: '400 kg',
+      quality: 'Premium',
+      germination: '91%',
+      description: 'Pungent ginger variety with medicinal properties',
+      image: '🫚',
+      sellerDetails: {
+        name: 'Mamoni Gogoi',
+        phone: '+91 98765 10112',
+        email: 'mamoni@spices.in',
+        address: 'Jorhat, Assam',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 156
+      }
+    },
+    // Telangana
+    {
+      id: 29,
+      name: 'Jowar Seeds (Sorghum)',
+      variety: 'Hybrid',
+      price: 310,
+      region: 'Telangana',
+      seller: 'Ramana Rao',
+      rating: 4.4,
+      reviews: 187,
+      quantity: '900 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Drought-resistant sorghum variety',
+      image: '🌾',
+      sellerDetails: {
+        name: 'Ramana Rao',
+        phone: '+91 98765 10113',
+        email: 'ramana@millets.in',
+        address: 'Hyderabad, Telangana',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 223
+      }
+    },
+    {
+      id: 30,
+      name: 'Pigeon Pea Seeds (Tur)',
+      variety: 'Hybrid',
+      price: 490,
+      region: 'Telangana',
+      seller: 'Madhavi Reddy',
+      rating: 4.6,
+      reviews: 145,
+      quantity: '750 kg',
+      quality: 'Premium',
+      germination: '94%',
+      description: 'High-yielding arhar variety',
+      image: '🫘',
+      sellerDetails: {
+        name: 'Madhavi Reddy',
+        phone: '+91 98765 10114',
+        email: 'madhavi@pulses.in',
+        address: 'Warangal, Telangana',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 198
+      }
+    },
+    // Odisha
+    {
+      id: 31,
+      name: 'Black Gram Seeds (Urad)',
+      variety: 'Traditional',
+      price: 540,
+      region: 'Odisha',
+      seller: 'Bikash Panda',
+      rating: 4.5,
+      reviews: 134,
+      quantity: '600 kg',
+      quality: 'Premium',
+      germination: '92%',
+      description: 'High protein black gram variety',
+      image: '🫘',
+      sellerDetails: {
+        name: 'Bikash Panda',
+        phone: '+91 98765 10115',
+        email: 'bikash@pulses.in',
+        address: 'Bhubaneswar, Odisha',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 167
+      }
+    },
+    {
+      id: 32,
+      name: 'Okra Seeds (Bhindi)',
+      variety: 'Hybrid',
+      price: 1300,
+      region: 'Odisha',
+      seller: 'Sujata Nayak',
+      rating: 4.7,
+      reviews: 98,
+      quantity: '70 kg',
+      quality: 'Premium',
+      germination: '95%',
+      description: 'Tender okra variety with high yield',
+      image: '🥒',
+      sellerDetails: {
+        name: 'Sujata Nayak',
+        phone: '+91 98765 10116',
+        email: 'sujata@vegseeds.in',
+        address: 'Cuttack, Odisha',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 145
+      }
+    },
+    // Jharkhand
+    {
+      id: 33,
+      name: 'Green Gram Seeds (Moong)',
+      variety: 'Hybrid',
+      price: 510,
+      region: 'Jharkhand',
+      seller: 'Santosh Kumar',
+      rating: 4.4,
+      reviews: 156,
+      quantity: '700 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Fast-growing moong variety',
+      image: '🫘',
+      sellerDetails: {
+        name: 'Santosh Kumar',
+        phone: '+91 98765 10117',
+        email: 'santosh@pulses.in',
+        address: 'Ranchi, Jharkhand',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 178
+      }
+    },
+    // Chhattisgarh
+    {
+      id: 34,
+      name: 'Tamarind Seeds',
+      variety: 'Traditional',
+      price: 280,
+      region: 'Chhattisgarh',
+      seller: 'Dilip Sahu',
+      rating: 4.3,
+      reviews: 112,
+      quantity: '500 kg',
+      quality: 'Standard',
+      germination: '85%',
+      description: 'Sour tamarind variety for culinary use',
+      image: '🌰',
+      sellerDetails: {
+        name: 'Dilip Sahu',
+        phone: '+91 98765 10118',
+        email: 'dilip@fruitseeds.in',
+        address: 'Raipur, Chhattisgarh',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 134
+      }
+    },
+    // Uttarakhand
+    {
+      id: 35,
+      name: 'Apple Seeds',
+      variety: 'Hybrid',
+      price: 6500,
+      region: 'Uttarakhand',
+      seller: 'Vinod Rawat',
+      rating: 4.8,
+      reviews: 89,
+      quantity: '20 kg',
+      quality: 'Premium',
+      germination: '88%',
+      description: 'Royal Delicious apple variety',
+      image: '🍎',
+      sellerDetails: {
+        name: 'Vinod Rawat',
+        phone: '+91 98765 10119',
+        email: 'vinod@fruitseeds.in',
+        address: 'Dehradun, Uttarakhand',
+        verified: true,
+        memberSince: '2019',
+        totalSales: 112
+      }
+    },
+    // Himachal Pradesh
+    {
+      id: 36,
+      name: 'Pea Seeds',
+      variety: 'Hybrid',
+      price: 890,
+      region: 'Himachal Pradesh',
+      seller: 'Neha Thakur',
+      rating: 4.6,
+      reviews: 145,
+      quantity: '350 kg',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'Sweet garden pea variety',
+      image: '🫛',
+      sellerDetails: {
+        name: 'Neha Thakur',
+        phone: '+91 98765 10120',
+        email: 'neha@vegseeds.in',
+        address: 'Shimla, Himachal Pradesh',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 167
+      }
+    },
+    // Goa
+    {
+      id: 37,
+      name: 'Cashew Nut Seeds',
+      variety: 'Hybrid',
+      price: 4500,
+      region: 'Goa',
+      seller: 'Francis D\'Souza',
+      rating: 4.7,
+      reviews: 123,
+      quantity: '100 kg',
+      quality: 'Premium',
+      germination: '89%',
+      description: 'High-yielding cashew variety',
+      image: '🥜',
+      sellerDetails: {
+        name: 'Francis D\'Souza',
+        phone: '+91 98765 10121',
+        email: 'francis@cashew.in',
+        address: 'Panaji, Goa',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 145
+      }
+    },
+    // Arunachal Pradesh
+    {
+      id: 38,
+      name: 'Orange Seeds',
+      variety: 'Traditional',
+      price: 3200,
+      region: 'Arunachal Pradesh',
+      seller: 'Taba Tara',
+      rating: 4.5,
+      reviews: 78,
+      quantity: '60 kg',
+      quality: 'Premium',
+      germination: '87%',
+      description: 'Sweet Khasi orange variety',
+      image: '🍊',
+      sellerDetails: {
+        name: 'Taba Tara',
+        phone: '+91 98765 10122',
+        email: 'taba@fruitseeds.in',
+        address: 'Itanagar, Arunachal Pradesh',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 98
+      }
+    },
+    // Manipur
+    {
+      id: 39,
+      name: 'Pineapple Suckers',
+      variety: 'Traditional',
+      price: 180,
+      region: 'Manipur',
+      seller: 'Bina Devi',
+      rating: 4.4,
+      reviews: 92,
+      quantity: '400 units',
+      quality: 'Premium',
+      germination: '91%',
+      description: 'Sweet Queen pineapple variety',
+      image: '🍍',
+      sellerDetails: {
+        name: 'Bina Devi',
+        phone: '+91 98765 10123',
+        email: 'bina@fruitseeds.in',
+        address: 'Imphal, Manipur',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 124
+      }
+    },
+    // Meghalaya
+    {
+      id: 40,
+      name: 'Areca Nut Seeds',
+      variety: 'Traditional',
+      price: 2800,
+      region: 'Meghalaya',
+      seller: 'Peter Lyngdoh',
+      rating: 4.6,
+      reviews: 87,
+      quantity: '150 kg',
+      quality: 'Premium',
+      germination: '88%',
+      description: 'Supari seeds with good market value',
+      image: '🌰',
+      sellerDetails: {
+        name: 'Peter Lyngdoh',
+        phone: '+91 98765 10124',
+        email: 'peter@arecanut.in',
+        address: 'Shillong, Meghalaya',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 112
+      }
+    },
+    // Nagaland
+    {
+      id: 41,
+      name: 'King Chilli Seeds',
+      variety: 'Traditional',
+      price: 8500,
+      region: 'Nagaland',
+      seller: 'Keviseno Sekhose',
+      rating: 4.9,
+      reviews: 134,
+      quantity: '15 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Worlds hottest Bhut Jolokia chilli',
+      image: '🌶️',
+      sellerDetails: {
+        name: 'Keviseno Sekhose',
+        phone: '+91 98765 10125',
+        email: 'keviseno@chilli.in',
+        address: 'Kohima, Nagaland',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 156
+      }
+    },
+    // Tripura
+    {
+      id: 42,
+      name: 'Rubber Seeds',
+      variety: 'Hybrid',
+      price: 950,
+      region: 'Tripura',
+      seller: 'Subhas Deb',
+      rating: 4.5,
+      reviews: 98,
+      quantity: '200 kg',
+      quality: 'Premium',
+      germination: '89%',
+      description: 'High latex yielding rubber variety',
+      image: '🌳',
+      sellerDetails: {
+        name: 'Subhas Deb',
+        phone: '+91 98765 10126',
+        email: 'subhas@rubber.in',
+        address: 'Agartala, Tripura',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 123
+      }
+    },
+    // Mizoram
+    {
+      id: 43,
+      name: 'Passion Fruit Seeds',
+      variety: 'Hybrid',
+      price: 5200,
+      region: 'Mizoram',
+      seller: 'Lalthanzami',
+      rating: 4.7,
+      reviews: 76,
+      quantity: '35 kg',
+      quality: 'Premium',
+      germination: '90%',
+      description: 'Aromatic passion fruit variety',
+      image: '🥭',
+      sellerDetails: {
+        name: 'Lalthanzami',
+        phone: '+91 98765 10127',
+        email: 'lalthanzami@fruits.in',
+        address: 'Aizawl, Mizoram',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 89
+      }
+    },
+    // Sikkim
+    {
+      id: 44,
+      name: 'Organic Cabbage Seeds',
+      variety: 'Hybrid',
+      price: 1800,
+      region: 'Sikkim',
+      seller: 'Tshering Bhutia',
+      rating: 4.8,
+      reviews: 112,
+      quantity: '45 kg',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'Organic certified cabbage variety',
+      image: '🥬',
+      sellerDetails: {
+        name: 'Tshering Bhutia',
+        phone: '+91 98765 10128',
+        email: 'tshering@organic.in',
+        address: 'Gangtok, Sikkim',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 134
+      }
+    },
+    // Additional varieties for diversity
+    {
+      id: 45,
+      name: 'Cucumber Seeds',
+      variety: 'Hybrid',
+      price: 1400,
+      region: 'Haryana',
+      seller: 'Rajbir Yadav',
+      rating: 4.5,
+      reviews: 98,
+      quantity: '80 kg',
+      quality: 'Premium',
+      germination: '95%',
+      description: 'Crispy cucumber variety for salads',
+      image: '🥒',
+      sellerDetails: {
+        name: 'Rajbir Yadav',
+        phone: '+91 98765 10129',
+        email: 'rajbir@vegseeds.in',
+        address: 'Rohtak, Haryana',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 156
+      }
+    },
+    {
+      id: 46,
+      name: 'Capsicum Seeds (Bell Pepper)',
+      variety: 'Hybrid',
+      price: 2200,
+      region: 'Karnataka',
+      seller: 'Sheetal Hegde',
+      rating: 4.7,
+      reviews: 123,
+      quantity: '50 kg',
+      quality: 'Premium',
+      germination: '96%',
+      description: 'Multi-colored capsicum variety',
+      image: '🫑',
+      sellerDetails: {
+        name: 'Sheetal Hegde',
+        phone: '+91 98765 10130',
+        email: 'sheetal@vegseeds.in',
+        address: 'Belgaum, Karnataka',
+        verified: true,
+        memberSince: '2021',
+        totalSales: 167
+      }
+    },
+    {
+      id: 47,
+      name: 'Cauliflower Seeds',
+      variety: 'Hybrid',
+      price: 1900,
+      region: 'Punjab',
+      seller: 'Kuldeep Kaur',
+      rating: 4.6,
+      reviews: 134,
+      quantity: '55 kg',
+      quality: 'Premium',
+      germination: '94%',
+      description: 'White snowball cauliflower variety',
+      image: '🥦',
+      sellerDetails: {
+        name: 'Kuldeep Kaur',
+        phone: '+91 98765 10131',
+        email: 'kuldeep@vegseeds.in',
+        address: 'Jalandhar, Punjab',
+        verified: true,
+        memberSince: '2020',
+        totalSales: 189
+      }
+    },
+    {
+      id: 48,
+      name: 'Bottle Gourd Seeds',
+      variety: 'Hybrid',
+      price: 1100,
+      region: 'Uttar Pradesh',
+      seller: 'Ajay Gupta',
+      rating: 4.4,
+      reviews: 109,
+      quantity: '90 kg',
+      quality: 'Premium',
+      germination: '93%',
+      description: 'Long bottle gourd variety',
+      image: '🥒',
+      sellerDetails: {
+        name: 'Ajay Gupta',
+        phone: '+91 98765 10132',
+        email: 'ajay@vegseeds.in',
+        address: 'Meerut, Uttar Pradesh',
+        verified: true,
+        memberSince: '2022',
+        totalSales: 145
+      }
+    }
+  ];
+
+  const regions = [
+    'all',
+    'Andhra Pradesh',
+    'Arunachal Pradesh',
+    'Assam',
+    'Bihar',
+    'Chhattisgarh',
+    'Goa',
+    'Gujarat',
+    'Haryana',
+    'Himachal Pradesh',
+    'Jharkhand',
+    'Karnataka',
+    'Kerala',
+    'Madhya Pradesh',
+    'Maharashtra',
+    'Manipur',
+    'Meghalaya',
+    'Mizoram',
+    'Nagaland',
+    'Odisha',
+    'Punjab',
+    'Rajasthan',
+    'Sikkim',
+    'Tamil Nadu',
+    'Telangana',
+    'Tripura',
+    'Uttar Pradesh',
+    'Uttarakhand',
+    'West Bengal'
+  ];
+
+  const seedEmojis = ['🌱', '🌾', '🌽', '🍅', '🌶️', '🥔', '🥕', '🥒', '🥬', '🫑', '🧅', '🍆', '🥜', '🫘', '🌻', '🌿', '🍃', '🥥', '🍊', '🍎', '🍇', '🍍', '🥭', '🌰', '🎋', '🌳'];
+
+  const allSeeds = useMemo(() => [...seedData, ...userSeeds], [userSeeds]);
+
+  const filteredSeeds = useMemo(() => {
+    return allSeeds.filter(seed => {
+      const matchesSearch = seed.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                          seed.variety.toLowerCase().includes(searchQuery.toLowerCase());
+      const matchesRegion = selectedRegion === 'all' || seed.region === selectedRegion;
+      return matchesSearch && matchesRegion;
+    });
+  }, [searchQuery, selectedRegion, allSeeds]);
+
+  const handleAddSeed = () => {
+    if (!newSeed.name || !newSeed.price || !newSeed.quantity || !newSeed.sellerDetails.name || !newSeed.sellerDetails.phone) {
+      alert('Please fill in all required fields!');
+      return;
+    }
+
+    if (editingSeedId) {
+      // Update existing seed
+      setUserSeeds(userSeeds.map(seed => 
+        seed.id === editingSeedId 
+          ? { ...newSeed, id: editingSeedId, seller: newSeed.sellerDetails.name }
+          : seed
+      ));
+      setEditingSeedId(null);
+    } else {
+      // Add new seed
+      const seedToAdd = {
+        ...newSeed,
+        id: Date.now(),
+        seller: newSeed.sellerDetails.name,
+        rating: 0,
+        reviews: 0
+      };
+      setUserSeeds([...userSeeds, seedToAdd]);
+    }
+
+    // Reset form
+    setNewSeed({
+      name: '',
+      variety: 'Hybrid',
+      price: '',
+      region: 'Tamil Nadu',
+      seller: '',
+      quantity: '',
+      quality: 'Premium',
+      germination: '',
+      description: '',
+      image: '🌱',
+      rating: 0,
+      reviews: 0,
+      sellerDetails: {
+        name: '',
+        phone: '',
+        email: '',
+        address: '',
+        verified: true,
+        memberSince: new Date().getFullYear().toString(),
+        totalSales: 0
+      }
+    });
+    setShowAddSeedForm(false);
+    setActiveTab('seller-dashboard');
+  };
+
+  const handleEditSeed = (seed) => {
+    setNewSeed(seed);
+    setEditingSeedId(seed.id);
+    setShowAddSeedForm(true);
+  };
+
+  const handleDeleteSeed = (seedId) => {
+    if (window.confirm('Are you sure you want to delete this seed listing?')) {
+      setUserSeeds(userSeeds.filter(seed => seed.id !== seedId));
+    }
+  };
+
+  const handleCancelForm = () => {
+    setShowAddSeedForm(false);
+    setEditingSeedId(null);
+    setNewSeed({
+      name: '',
+      variety: 'Hybrid',
+      price: '',
+      region: 'Tamil Nadu',
+      seller: '',
+      quantity: '',
+      quality: 'Premium',
+      germination: '',
+      description: '',
+      image: '🌱',
+      rating: 0,
+      reviews: 0,
+      sellerDetails: {
+        name: '',
+        phone: '',
+        email: '',
+        address: '',
+        verified: true,
+        memberSince: new Date().getFullYear().toString(),
+        totalSales: 0
+      }
+    });
+  };
+
+  const toggleCompare = (seed) => {
+    if (compareList.find(s => s.id === seed.id)) {
+      setCompareList(compareList.filter(s => s.id !== seed.id));
+    } else if (compareList.length < 3) {
+      setCompareList([...compareList, seed]);
+    }
+  };
+
+  const addToCart = (seed) => {
+    if (!cartItems.find(item => item.id === seed.id)) {
+      setCartItems([...cartItems, { ...seed, orderQty: 1 }]);
+    }
+  };
+
+  // Contact Modal Component
+  const ContactModal = ({ seed, onClose }) => {
+    if (!seed) return null;
+
+    return (
+      <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+        <div className="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+          <div className="sticky top-0 bg-white border-b px-6 py-4 flex items-center justify-between">
+            <h3 className="text-2xl font-bold">Contact Seller</h3>
+            <button
+              onClick={onClose}
+              className="text-gray-400 hover:text-gray-600 p-2"
+            >
+              <X size={24} />
+            </button>
+          </div>
+
+          <div className="p-6 space-y-6">
+            {/* Seller Info Card */}
+            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <div className="flex items-center gap-2 mb-2">
+                    <h4 className="text-2xl font-bold text-green-900">{seed.sellerDetails.name}</h4>
+                    {seed.sellerDetails.verified && (
+                      <Shield className="text-green-600 fill-green-600" size={24} />
+                    )}
+                  </div>
+                  <p className="text-green-700 text-sm">
+                    Member since {seed.sellerDetails.memberSince} • {seed.sellerDetails.totalSales} successful sales
+                  </p>
+                </div>
+                <div className="bg-white rounded-lg px-4 py-2 text-center">
+                  <div className="flex items-center gap-1">
+                    <Star className="text-yellow-500 fill-yellow-500" size={20} />
+                    <span className="font-bold text-lg">{seed.rating}</span>
+                  </div>
+                  <p className="text-xs text-gray-600">{seed.reviews} reviews</p>
+                </div>
+              </div>
+
+              {seed.sellerDetails.verified && (
+                <div className="bg-white rounded-lg p-3 flex items-center gap-2 text-sm text-green-800">
+                  <CheckCircle className="text-green-600" size={18} />
+                  <span className="font-semibold">Verified Seller - Identity and contact details confirmed</span>
+                </div>
+              )}
+            </div>
+
+            {/* Seed Info */}
+            <div className="border-2 border-green-200 rounded-xl p-4 bg-green-50">
+              <p className="text-sm text-gray-600 mb-2">Inquiring about:</p>
+              <div className="flex items-center gap-4">
+                <div className="text-4xl">{seed.image}</div>
+                <div>
+                  <h5 className="font-bold text-lg">{seed.name}</h5>
+                  <p className="text-gray-600 text-sm">{seed.variety} • ₹{seed.price}/kg</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Contact Details */}
+            <div className="space-y-4">
+              <h4 className="font-bold text-lg">Verified Contact Information</h4>
+              
+              <div className="space-y-3">
+                <a
+                  href={`tel:${seed.sellerDetails.phone}`}
+                  className="flex items-center gap-4 p-4 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors group"
+                >
+                  <div className="bg-blue-600 p-3 rounded-full">
+                    <Phone className="text-white" size={24} />
+                  </div>
+                  <div className="flex-1">
+                    <p className="text-sm text-gray-600">Phone Number</p>
+                    <p className="font-semibold text-lg group-hover:text-blue-600">{seed.sellerDetails.phone}</p>
+                  </div>
+                  <ArrowRight className="text-blue-600" size={20} />
+                </a>
+
+                <a
+                  href={`mailto:${seed.sellerDetails.email}`}
+                  className="flex items-center gap-4 p-4 bg-purple-50 rounded-lg hover:bg-purple-100 transition-colors group"
+                >
+                  <div className="bg-purple-600 p-3 rounded-full">
+                    <Mail className="text-white" size={24} />
+                  </div>
+                  <div className="flex-1">
+                    <p className="text-sm text-gray-600">Email Address</p>
+                    <p className="font-semibold text-lg group-hover:text-purple-600 break-all">{seed.sellerDetails.email}</p>
+                  </div>
+                  <ArrowRight className="text-purple-600" size={20} />
+                </a>
+
+                <div className="flex items-center gap-4 p-4 bg-orange-50 rounded-lg">
+                  <div className="bg-orange-600 p-3 rounded-full">
+                    <MapPinned className="text-white" size={24} />
+                  </div>
+                  <div className="flex-1">
+                    <p className="text-sm text-gray-600">Location</p>
+                    <p className="font-semibold text-lg">{seed.sellerDetails.address}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Send Message */}
+            <div className="space-y-3">
+              <h4 className="font-bold text-lg">Send a Message</h4>
+              <textarea
+                placeholder="Type your message here... (e.g., inquiry about quantity, delivery, quality details)"
+                value={contactMessage}
+                onChange={(e) => setContactMessage(e.target.value)}
+                className="w-full p-4 border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent min-h-[120px]"
+              />
+              <button className="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 font-semibold flex items-center justify-center gap-2">
+                <MessageCircle size={20} />
+                Send Message via WhatsApp
+              </button>
+            </div>
+
+            {/* Trust & Safety */}
+            <div className="bg-gray-50 rounded-lg p-4 text-sm text-gray-600">
+              <p className="font-semibold text-gray-800 mb-2">🛡️ Trust & Safety Tips:</p>
+              <ul className="space-y-1 list-disc list-inside">
+                <li>Verify seed quality before making full payment</li>
+                <li>Use platform's secure payment for transaction protection</li>
+                <li>Request seed testing certificates if available</li>
+                <li>Meet in safe public locations if collecting in person</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  };
+
+  // Seller Dashboard Page
+  const SellerDashboard = () => (
+    <div className="space-y-6">
+      <div className="flex items-center justify-between">
+        <div>
+          <h2 className="text-3xl font-bold">Seller Dashboard</h2>
+          <p className="text-gray-600 mt-2">Manage your seed listings and track your sales</p>
+        </div>
+        <button
+          onClick={() => {
+            setShowAddSeedForm(true);
+            setEditingSeedId(null);
+          }}
+          className="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 flex items-center gap-2 font-semibold"
+        >
+          <Sprout size={20} />
+          Add New Seed
+        </button>
+      </div>
+
+      {/* Dashboard Stats */}
+      <div className="grid md:grid-cols-4 gap-6">
+        <div className="bg-gradient-to-br from-green-500 to-green-600 text-white rounded-xl p-6">
+          <div className="flex items-center justify-between mb-2">
+            <Package size={32} />
+            <span className="text-3xl font-bold">{userSeeds.length}</span>
+          </div>
+          <p className="text-green-100">Total Listings</p>
+        </div>
+        
+        <div className="bg-gradient-to-br from-blue-500 to-blue-600 text-white rounded-xl p-6">
+          <div className="flex items-center justify-between mb-2">
+            <Eye size={32} />
+            <span className="text-3xl font-bold">{userSeeds.reduce((sum, s) => sum + (s.reviews || 0), 0)}</span>
+          </div>
+          <p className="text-blue-100">Total Views</p>
+        </div>
+        
+        <div className="bg-gradient-to-br from-orange-500 to-orange-600 text-white rounded-xl p-6">
+          <div className="flex items-center justify-between mb-2">
+            <ShoppingCart size={32} />
+            <span className="text-3xl font-bold">₹{userSeeds.reduce((sum, s) => sum + (s.price * 10), 0)}</span>
+          </div>
+          <p className="text-orange-100">Total Revenue</p>
+        </div>
+        
+        <div className="bg-gradient-to-br from-purple-500 to-purple-600 text-white rounded-xl p-6">
+          <div className="flex items-center justify-between mb-2">
+            <Star className="fill-white" size={32} />
+            <span className="text-3xl font-bold">{userSeeds.length > 0 ? (userSeeds.reduce((sum, s) => sum + (s.rating || 0), 0) / userSeeds.length).toFixed(1) : '0.0'}</span>
+          </div>
+          <p className="text-purple-100">Average Rating</p>
+        </div>
+      </div>
+
+      {/* Seed Listings Table */}
+      <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+        <div className="p-6 border-b bg-gray-50">
+          <h3 className="text-xl font-bold">My Seed Listings</h3>
+        </div>
+
+        {userSeeds.length === 0 ? (
+          <div className="text-center py-12">
+            <div className="text-6xl mb-4">🌱</div>
+            <p className="text-xl text-gray-600 mb-4">No seed listings yet</p>
+            <button
+              onClick={() => setShowAddSeedForm(true)}
+              className="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700"
+            >
+              Add Your First Seed
+            </button>
+          </div>
+        ) : (
+          <div className="overflow-x-auto">
+            <table className="w-full">
+              <thead className="bg-gray-100">
+                <tr>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Seed</th>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Price</th>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Quantity</th>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Region</th>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Quality</th>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Status</th>
+                  <th className="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Actions</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-200">
+                {userSeeds.map(seed => (
+                  <tr key={seed.id} className="hover:bg-gray-50">
+                    <td className="px-6 py-4">
+                      <div className="flex items-center gap-3">
+                        <div className="text-3xl">{seed.image}</div>
+                        <div>
+                          <div className="font-semibold">{seed.name}</div>
+                          <div className="text-sm text-gray-500">{seed.variety}</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td className="px-6 py-4">
+                      <span className="text-lg font-bold text-green-600">₹{seed.price}</span>
+                      <span className="text-sm text-gray-500">/kg</span>
+                    </td>
+                    <td className="px-6 py-4">{seed.quantity}</td>
+                    <td className="px-6 py-4">{seed.region}</td>
+                    <td className="px-6 py-4">
+                      <span className={`px-3 py-1 rounded-full text-xs font-semibold ${
+                        seed.quality === 'Premium' ? 'bg-green-100 text-green-700' : 'bg-blue-100 text-blue-700'
+                      }`}>
+                        {seed.quality}
+                      </span>
+                    </td>
+                    <td className="px-6 py-4">
+                      <span className="px-3 py-1 rounded-full text-xs font-semibold bg-green-100 text-green-700">
+                        Active
+                      </span>
+                    </td>
+                    <td className="px-6 py-4">
+                      <div className="flex gap-2">
+                        <button
+                          onClick={() => handleEditSeed(seed)}
+                          className="text-blue-600 hover:text-blue-700 font-semibold"
+                        >
+                          Edit
+                        </button>
+                        <button
+                          onClick={() => handleDeleteSeed(seed.id)}
+                          className="text-red-600 hover:text-red-700 font-semibold"
+                        >
+                          Delete
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
+
+      {/* Recent Activity */}
+      <div className="bg-white rounded-xl shadow-lg p-6">
+        <h3 className="text-xl font-bold mb-4">Recent Activity</h3>
+        <div className="space-y-4">
+          {userSeeds.slice(0, 5).map(seed => (
+            <div key={seed.id} className="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+              <div className="text-2xl">{seed.image}</div>
+              <div className="flex-1">
+                <p className="font-semibold">{seed.name}</p>
+                <p className="text-sm text-gray-600">Listed in {seed.region}</p>
+              </div>
+              <div className="text-right">
+                <p className="font-bold text-green-600">₹{seed.price}/kg</p>
+                <p className="text-sm text-gray-500">{seed.quantity} available</p>
+              </div>
+            </div>
+          ))}
+          {userSeeds.length === 0 && (
+            <p className="text-center text-gray-500 py-8">No recent activity</p>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+
+  // Add Seed Form Modal
+  const AddSeedFormModal = () => (
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4 overflow-y-auto">
+      <div className="bg-white rounded-2xl max-w-3xl w-full my-8">
+        <div className="sticky top-0 bg-white border-b px-6 py-4 flex items-center justify-between rounded-t-2xl">
+          <h3 className="text-2xl font-bold">{editingSeedId ? 'Edit Seed Listing' : 'Add New Seed Listing'}</h3>
+          <button
+            onClick={handleCancelForm}
+            className="text-gray-400 hover:text-gray-600 p-2"
+          >
+            <X size={24} />
+          </button>
+        </div>
+
+        <div className="p-6 space-y-6 max-h-[calc(100vh-200px)] overflow-y-auto">
+          {/* Seed Information */}
+          <div className="bg-green-50 rounded-xl p-6">
+            <h4 className="font-bold text-lg mb-4 text-green-900">Seed Information</h4>
+            <div className="grid md:grid-cols-2 gap-4">
+              <div>
+                <label className="block text-sm font-semibold mb-2">Seed Name *</label>
+                <input
+                  type="text"
+                  value={newSeed.name}
+                  onChange={(e) => setNewSeed({...newSeed, name: e.target.value})}
+                  placeholder="e.g., BT Cotton Seeds"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                  required
+                />
+              </div>
+              
+              <div>
+                <label className="block text-sm font-semibold mb-2">Variety *</label>
+                <select
+                  value={newSeed.variety}
+                  onChange={(e) => setNewSeed({...newSeed, variety: e.target.value})}
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                >
+                  <option>Hybrid</option>
+                  <option>Traditional</option>
+                  <option>Premium</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Price per kg (₹) *</label>
+                <input
+                  type="number"
+                  value={newSeed.price}
+                  onChange={(e) => setNewSeed({...newSeed, price: e.target.value})}
+                  placeholder="e.g., 850"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                  required
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Available Quantity *</label>
+                <input
+                  type="text"
+                  value={newSeed.quantity}
+                  onChange={(e) => setNewSeed({...newSeed, quantity: e.target.value})}
+                  placeholder="e.g., 500 kg"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                  required
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Region *</label>
+                <select
+                  value={newSeed.region}
+                  onChange={(e) => setNewSeed({...newSeed, region: e.target.value})}
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                >
+                  {regions.filter(r => r !== 'all').map(region => (
+                    <option key={region} value={region}>{region}</option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Quality *</label>
+                <select
+                  value={newSeed.quality}
+                  onChange={(e) => setNewSeed({...newSeed, quality: e.target.value})}
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                >
+                  <option>Premium</option>
+                  <option>Standard</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Germination Rate (%) *</label>
+                <input
+                  type="text"
+                  value={newSeed.germination}
+                  onChange={(e) => setNewSeed({...newSeed, germination: e.target.value})}
+                  placeholder="e.g., 95%"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                  required
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Select Emoji</label>
+                <div className="flex flex-wrap gap-2 p-3 border border-gray-300 rounded-lg max-h-32 overflow-y-auto">
+                  {seedEmojis.map(emoji => (
+                    <button
+                      key={emoji}
+                      type="button"
+                      onClick={() => setNewSeed({...newSeed, image: emoji})}
+                      className={`text-2xl p-2 rounded hover:bg-gray-100 ${newSeed.image === emoji ? 'bg-green-100 ring-2 ring-green-500' : ''}`}
+                    >
+                      {emoji}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-4">
+              <label className="block text-sm font-semibold mb-2">Seed Description *</label>
+              <textarea
+                value={newSeed.description}
+                onChange={(e) => setNewSeed({...newSeed, description: e.target.value})}
+                placeholder="Describe your seed variety, its benefits, and growing conditions..."
+                className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 min-h-[100px]"
+                required
+              />
+            </div>
+          </div>
+
+          {/* Seller Information */}
+          <div className="bg-blue-50 rounded-xl p-6">
+            <h4 className="font-bold text-lg mb-4 text-blue-900">Your Contact Information</h4>
+            <div className="grid md:grid-cols-2 gap-4">
+              <div>
+                <label className="block text-sm font-semibold mb-2">Your Name *</label>
+                <input
+                  type="text"
+                  value={newSeed.sellerDetails.name}
+                  onChange={(e) => setNewSeed({...newSeed, sellerDetails: {...newSeed.sellerDetails, name: e.target.value}})}
+                  placeholder="e.g., Ravi Kumar"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  required
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Phone Number *</label>
+                <input
+                  type="tel"
+                  value={newSeed.sellerDetails.phone}
+                  onChange={(e) => setNewSeed({...newSeed, sellerDetails: {...newSeed.sellerDetails, phone: e.target.value}})}
+                  placeholder="e.g., +91 98765 43210"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  required
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Email Address</label>
+                <input
+                  type="email"
+                  value={newSeed.sellerDetails.email}
+                  onChange={(e) => setNewSeed({...newSeed, sellerDetails: {...newSeed.sellerDetails, email: e.target.value}})}
+                  placeholder="e.g., ravi@farmconnect.in"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-semibold mb-2">Full Address *</label>
+                <input
+                  type="text"
+                  value={newSeed.sellerDetails.address}
+                  onChange={(e) => setNewSeed({...newSeed, sellerDetails: {...newSeed.sellerDetails, address: e.target.value}})}
+                  placeholder="e.g., Coimbatore, Tamil Nadu"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  required
+                />
+              </div>
+            </div>
+
+            <div className="mt-4 bg-white rounded-lg p-4 flex items-start gap-3">
+              <Shield className="text-green-600 flex-shrink-0 mt-1" size={20} />
+              <div className="text-sm text-gray-700">
+                <p className="font-semibold mb-1">Your information will be verified</p>
+                <p>All seller details are verified to maintain platform trust and ensure buyer confidence.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Form Actions */}
+        <div className="sticky bottom-0 bg-gray-50 px-6 py-4 flex gap-3 justify-end border-t rounded-b-2xl">
+          <button
+            onClick={handleCancelForm}
+            className="px-6 py-3 border-2 border-gray-300 text-gray-700 rounded-lg hover:bg-gray-100 font-semibold"
+          >
+            Cancel
+          </button>
+          <button
+            onClick={handleAddSeed}
+            className="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 font-semibold flex items-center gap-2"
+          >
+            <CheckCircle size={20} />
+            {editingSeedId ? 'Update Listing' : 'Submit Listing'}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+  const HomePage = () => (
+    <div className="space-y-12">
+      {/* Hero Section */}
+      <div className="bg-gradient-to-r from-green-600 to-green-800 text-white rounded-2xl p-12 text-center">
+        <div className="text-6xl mb-4">🌱</div>
+        <h1 className="text-5xl font-bold mb-4">Seedify</h1>
+        <p className="text-2xl mb-6">Shaping the Future of Agriculture in Technology</p>
+        <p className="text-lg mb-8 max-w-2xl mx-auto">
+          A smart platform connecting farmers with quality seeds. Easy access, real-time updates, and transparent pricing.
+        </p>
+        <button 
+          onClick={() => setActiveTab('browse')}
+          className="bg-white text-green-700 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-green-50 inline-flex items-center gap-2"
+        >
+          Browse Seeds <ArrowRight size={20} />
+        </button>
+      </div>
+
+      {/* Problem & Solution */}
+      <div className="grid md:grid-cols-2 gap-8">
+        <div className="bg-red-50 rounded-xl p-8">
+          <h3 className="text-2xl font-bold text-red-900 mb-4">Problems We Solve</h3>
+          <ul className="space-y-3 text-red-800">
+            <li className="flex items-start gap-3">
+              <MapPin size={20} className="mt-1 flex-shrink-0" />
+              <span>Difficulty checking seed availability across regions</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <DollarSign size={20} className="mt-1 flex-shrink-0" />
+              <span>Limited awareness about pricing and availability</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <Package size={20} className="mt-1 flex-shrink-0" />
+              <span>Inconsistent seed quality and no central database</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div className="bg-green-50 rounded-xl p-8">
+          <h3 className="text-2xl font-bold text-green-900 mb-4">Our Solutions</h3>
+          <ul className="space-y-3 text-green-800">
+            <li className="flex items-start gap-3">
+              <CheckCircle size={20} className="mt-1 flex-shrink-0" />
+              <span>Location-based seed availability suggestions</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <CheckCircle size={20} className="mt-1 flex-shrink-0" />
+              <span>Real-time updates on seed stock and pricing</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <CheckCircle size={20} className="mt-1 flex-shrink-0" />
+              <span>Virtual seed exchange platform with quality ratings</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      {/* Features */}
+      <div>
+        <h2 className="text-3xl font-bold text-center mb-8">Platform Features</h2>
+        <div className="grid md:grid-cols-4 gap-6">
+          <div className="bg-white rounded-xl p-6 shadow-lg text-center hover:shadow-xl transition-shadow">
+            <MapPin className="mx-auto mb-4 text-green-600" size={40} />
+            <h4 className="font-bold text-lg mb-2">Location Search</h4>
+            <p className="text-gray-600 text-sm">Find seeds available in different regions</p>
+          </div>
+          <div className="bg-white rounded-xl p-6 shadow-lg text-center hover:shadow-xl transition-shadow">
+            <Sprout className="mx-auto mb-4 text-green-600" size={40} />
+            <h4 className="font-bold text-lg mb-2">Seed Details</h4>
+            <p className="text-gray-600 text-sm">Variety, price, and quality information</p>
+          </div>
+          <div className="bg-white rounded-xl p-6 shadow-lg text-center hover:shadow-xl transition-shadow">
+            <TrendingUp className="mx-auto mb-4 text-green-600" size={40} />
+            <h4 className="font-bold text-lg mb-2">Comparison Tool</h4>
+            <p className="text-gray-600 text-sm">Compare seeds from different sellers</p>
+          </div>
+          <div className="bg-white rounded-xl p-6 shadow-lg text-center hover:shadow-xl transition-shadow">
+            <Star className="mx-auto mb-4 text-green-600" size={40} />
+            <h4 className="font-bold text-lg mb-2">Farmer Feedback</h4>
+            <p className="text-gray-600 text-sm">Ratings and reviews on performance</p>
+          </div>
+        </div>
+      </div>
+
+      {/* Impact */}
+      <div className="bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-2xl p-10">
+        <h2 className="text-3xl font-bold text-center mb-8">Our Impact</h2>
+        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div className="flex items-center gap-4">
+            <CheckCircle size={32} className="flex-shrink-0" />
+            <span className="text-lg">Strengthened digital agriculture ecosystem in India</span>
+          </div>
+          <div className="flex items-center gap-4">
+            <CheckCircle size={32} className="flex-shrink-0" />
+            <span className="text-lg">Reduced dependency on middlemen</span>
+          </div>
+          <div className="flex items-center gap-4">
+            <CheckCircle size={32} className="flex-shrink-0" />
+            <span className="text-lg">Easier access to essential seeds for all farmers</span>
+          </div>
+          <div className="flex items-center gap-4">
+            <CheckCircle size={32} className="flex-shrink-0" />
+            <span className="text-lg">Improved connectivity between farmers from different regions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+
+  // Browse Seeds Page
+  const BrowsePage = () => (
+    <div className="space-y-6">
+      <div className="flex items-center justify-between">
+        <h2 className="text-3xl font-bold">Browse Seeds</h2>
+        {compareList.length > 0 && (
+          <button
+            onClick={() => setActiveTab('compare')}
+            className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 flex items-center gap-2"
+          >
+            Compare ({compareList.length})
+          </button>
+        )}
+      </div>
+
+      {/* Search and Filter */}
+      <div className="bg-white rounded-xl shadow-md p-6">
+        <div className="grid md:grid-cols-2 gap-4">
+          <div className="relative">
+            <Search className="absolute left-3 top-3 text-gray-400" size={20} />
+            <input
+              type="text"
+              placeholder="Search seeds by name or variety..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+            />
+          </div>
+          <div className="relative">
+            <MapPin className="absolute left-3 top-3 text-gray-400" size={20} />
+            <select
+              value={selectedRegion}
+              onChange={(e) => setSelectedRegion(e.target.value)}
+              className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 appearance-none"
+            >
+              {regions.map(region => (
+                <option key={region} value={region}>
+                  {region === 'all' ? 'All Regions' : region}
+                </option>
+              ))}
+            </select>
+            <ChevronDown className="absolute right-3 top-3 text-gray-400" size={20} />
+          </div>
+        </div>
+      </div>
+
+      {/* Seed Cards */}
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {filteredSeeds.map(seed => (
+          <div key={seed.id} className="bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow overflow-hidden">
+            <div className="bg-gradient-to-br from-green-100 to-green-200 p-8 text-center">
+              <div className="text-6xl mb-2">{seed.image}</div>
+              <span className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                {seed.variety}
+              </span>
+            </div>
+            
+            <div className="p-6">
+              <h3 className="text-xl font-bold mb-2">{seed.name}</h3>
+              
+              <div className="flex items-center gap-2 mb-3">
+                <MapPin size={16} className="text-gray-500" />
+                <span className="text-sm text-gray-600">{seed.region}</span>
+              </div>
+
+              <div className="flex items-center gap-2 mb-3">
+                <Users size={16} className="text-gray-500" />
+                <span className="text-sm text-gray-600">{seed.seller}</span>
+                {seed.sellerDetails.verified && (
+                  <Shield className="text-green-600 fill-green-600" size={14} />
+                )}
+              </div>
+
+              <div className="flex items-center gap-2 mb-4">
+                <Star className="text-yellow-500 fill-yellow-500" size={16} />
+                <span className="font-semibold">{seed.rating}</span>
+                <span className="text-sm text-gray-500">({seed.reviews} reviews)</span>
+              </div>
+
+              <div className="flex items-baseline gap-2 mb-4">
+                <span className="text-3xl font-bold text-green-600">₹{seed.price}</span>
+                <span className="text-sm text-gray-500">per kg</span>
+              </div>
+
+              <div className="space-y-2 mb-4 text-sm">
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Quality:</span>
+                  <span className="font-semibold">{seed.quality}</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Germination:</span>
+                  <span className="font-semibold text-green-600">{seed.germination}</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-gray-600">Available:</span>
+                  <span className="font-semibold">{seed.quantity}</span>
+                </div>
+              </div>
+
+              <div className="flex gap-2">
+                <button
+                  onClick={() => {
+                    setSelectedSeed(seed);
+                    setActiveTab('details');
+                  }}
+                  className="flex-1 bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 flex items-center justify-center gap-2"
+                >
+                  <Eye size={18} />
+                  View
+                </button>
+                <button
+                  onClick={() => toggleCompare(seed)}
+                  className={`px-4 py-2 rounded-lg border-2 transition-colors ${
+                    compareList.find(s => s.id === seed.id)
+                      ? 'bg-blue-600 border-blue-600 text-white'
+                      : 'border-blue-600 text-blue-600 hover:bg-blue-50'
+                  }`}
+                >
+                  <Filter size={18} />
+                </button>
+              </div>
+
+              <div className="flex gap-2 mt-2">
+                <button
+                  onClick={() => {
+                    setSelectedSeed(seed);
+                    setShowContactModal(true);
+                  }}
+                  className="flex-1 bg-white border-2 border-green-600 text-green-600 py-2 rounded-lg hover:bg-green-50 flex items-center justify-center gap-2"
+                >
+                  <Phone size={18} />
+                  Contact
+                </button>
+                <button
+                  onClick={() => addToCart(seed)}
+                  className="flex-1 bg-orange-600 text-white py-2 rounded-lg hover:bg-orange-700 flex items-center justify-center gap-2"
+                >
+                  <ShoppingCart size={18} />
+                  Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {filteredSeeds.length === 0 && (
+        <div className="text-center py-12">
+          <div className="text-6xl mb-4">🔍</div>
+          <p className="text-xl text-gray-600">No seeds found matching your criteria</p>
+        </div>
+      )}
+    </div>
+  );
+
+  // Seed Details Page
+  const DetailsPage = () => {
+    if (!selectedSeed) return null;
+
+    return (
+      <div className="max-w-4xl mx-auto space-y-6">
+        <button
+          onClick={() => setActiveTab('browse')}
+          className="text-green-600 hover:text-green-700 flex items-center gap-2 mb-4"
+        >
+          ← Back to Browse
+        </button>
+
+        <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          <div className="grid md:grid-cols-2">
+            <div className="bg-gradient-to-br from-green-100 to-green-200 p-12 flex items-center justify-center">
+              <div className="text-9xl">{selectedSeed.image}</div>
+            </div>
+            
+            <div className="p-8">
+              <span className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                {selectedSeed.variety}
+              </span>
+              <h1 className="text-3xl font-bold mt-4 mb-4">{selectedSeed.name}</h1>
+              
+              <div className="flex items-center gap-3 mb-6">
+                <Star className="text-yellow-500 fill-yellow-500" size={24} />
+                <span className="text-2xl font-bold">{selectedSeed.rating}</span>
+                <span className="text-gray-500">({selectedSeed.reviews} reviews)</span>
+              </div>
+
+              <div className="flex items-baseline gap-2 mb-6">
+                <span className="text-4xl font-bold text-green-600">₹{selectedSeed.price}</span>
+                <span className="text-lg text-gray-500">per kg</span>
+              </div>
+
+              <div className="space-y-4 mb-6">
+                <div className="flex items-center gap-3">
+                  <MapPin className="text-gray-400" size={20} />
+                  <div>
+                    <div className="text-sm text-gray-500">Region</div>
+                    <div className="font-semibold">{selectedSeed.region}</div>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Users className="text-gray-400" size={20} />
+                  <div>
+                    <div className="text-sm text-gray-500">Seller</div>
+                    <div className="font-semibold">{selectedSeed.seller}</div>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Package className="text-gray-400" size={20} />
+                  <div>
+                    <div className="text-sm text-gray-500">Available Quantity</div>
+                    <div className="font-semibold">{selectedSeed.quantity}</div>
+                  </div>
+                </div>
+              </div>
+
+              <button
+                onClick={() => addToCart(selectedSeed)}
+                className="w-full bg-orange-600 text-white py-3 rounded-lg hover:bg-orange-700 flex items-center justify-center gap-2 text-lg font-semibold mb-3"
+              >
+                <ShoppingCart size={20} />
+                Add to Cart
+              </button>
+
+              <button
+                onClick={() => setShowContactModal(true)}
+                className="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 flex items-center justify-center gap-2 text-lg font-semibold"
+              >
+                <Phone size={20} />
+                Contact Seller
+              </button>
+            </div>
+          </div>
+
+          <div className="border-t p-8">
+            <h3 className="text-xl font-bold mb-4">Seller Information</h3>
+            <div className="bg-green-50 rounded-xl p-6">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <div className="flex items-center gap-2 mb-1">
+                    <h4 className="text-xl font-bold text-green-900">{selectedSeed.sellerDetails.name}</h4>
+                    {selectedSeed.sellerDetails.verified && (
+                      <Shield className="text-green-600 fill-green-600" size={20} />
+                    )}
+                  </div>
+                  <p className="text-sm text-green-700">
+                    <MapPin size={14} className="inline mr-1" />
+                    {selectedSeed.sellerDetails.address}
+                  </p>
+                </div>
+                <div className="text-right">
+                  <p className="text-sm text-gray-600">Member since</p>
+                  <p className="font-bold text-green-700">{selectedSeed.sellerDetails.memberSince}</p>
+                </div>
+              </div>
+              
+              {selectedSeed.sellerDetails.verified && (
+                <div className="bg-white rounded-lg p-3 flex items-center gap-2 text-sm text-green-800 mb-4">
+                  <CheckCircle className="text-green-600" size={18} />
+                  <span className="font-semibold">Verified Seller - Trusted by {selectedSeed.sellerDetails.totalSales} farmers</span>
+                </div>
+              )}
+
+              <button
+                onClick={() => setShowContactModal(true)}
+                className="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 flex items-center justify-center gap-2"
+              >
+                <Phone size={18} />
+                View Contact Details
+              </button>
+            </div>
+          </div>
+
+          <div className="border-t p-8">
+            <h3 className="text-xl font-bold mb-4">Seed Details</h3>
+            <p className="text-gray-700 mb-6">{selectedSeed.description}</p>
+            
+            <div className="grid grid-cols-3 gap-4">
+              <div className="bg-green-50 p-4 rounded-lg">
+                <div className="text-sm text-gray-600 mb-1">Quality</div>
+                <div className="text-xl font-bold text-green-700">{selectedSeed.quality}</div>
+              </div>
+              <div className="bg-blue-50 p-4 rounded-lg">
+                <div className="text-sm text-gray-600 mb-1">Germination Rate</div>
+                <div className="text-xl font-bold text-blue-700">{selectedSeed.germination}</div>
+              </div>
+              <div className="bg-purple-50 p-4 rounded-lg">
+                <div className="text-sm text-gray-600 mb-1">Type</div>
+                <div className="text-xl font-bold text-purple-700">{selectedSeed.variety}</div>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t p-8 bg-gray-50">
+            <h3 className="text-xl font-bold mb-4">Farmer Reviews</h3>
+            <div className="space-y-4">
+              {[
+                { name: 'Rajesh M.', rating: 5, comment: 'Excellent quality seeds with great germination rate!' },
+                { name: 'Priya S.', rating: 4, comment: 'Good seeds, delivered on time. Happy with the purchase.' },
+                { name: 'Kumar P.', rating: 5, comment: 'Best quality seeds I have purchased. Highly recommended!' }
+              ].map((review, idx) => (
+                <div key={idx} className="bg-white p-4 rounded-lg">
+                  <div className="flex items-center gap-2 mb-2">
+                    <span className="font-semibold">{review.name}</span>
+                    <div className="flex items-center gap-1">
+                      {[...Array(review.rating)].map((_, i) => (
+                        <Star key={i} size={14} className="text-yellow-500 fill-yellow-500" />
+                      ))}
+                    </div>
+                  </div>
+                  <p className="text-gray-700">{review.comment}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  };
+
+  // Compare Page
+  const ComparePage = () => (
+    <div className="space-y-6">
+      <h2 className="text-3xl font-bold">Compare Seeds</h2>
+      
+      {compareList.length === 0 ? (
+        <div className="text-center py-12 bg-white rounded-xl">
+          <div className="text-6xl mb-4">📊</div>
+          <p className="text-xl text-gray-600 mb-4">No seeds selected for comparison</p>
+          <button
+            onClick={() => setActiveTab('browse')}
+            className="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700"
+          >
+            Browse Seeds
+          </button>
+        </div>
+      ) : (
+        <div className="bg-white rounded-xl shadow-lg overflow-x-auto">
+          <table className="w-full">
+            <thead>
+              <tr className="bg-gray-100">
+                <th className="p-4 text-left font-semibold">Feature</th>
+                {compareList.map(seed => (
+                  <th key={seed.id} className="p-4 text-center">
+                    <div className="text-4xl mb-2">{seed.image}</div>
+                    <div className="font-bold">{seed.name}</div>
+                    <button
+                      onClick={() => toggleCompare(seed)}
+                      className="text-red-600 text-sm mt-2 hover:text-red-700"
+                    >
+                      Remove
+                    </button>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Price (per kg)</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center text-2xl font-bold text-green-600">
+                    ₹{seed.price}
+                  </td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Region</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">{seed.region}</td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Variety</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">{seed.variety}</td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Quality</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">{seed.quality}</td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Germination Rate</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center font-semibold text-green-600">
+                    {seed.germination}
+                  </td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Rating</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">
+                    <div className="flex items-center justify-center gap-2">
+                      <Star className="text-yellow-500 fill-yellow-500" size={20} />
+                      <span className="font-bold">{seed.rating}</span>
+                    </div>
+                  </td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Seller</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">{seed.seller}</td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 font-semibold bg-gray-50">Available Quantity</td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">{seed.quantity}</td>
+                ))}
+              </tr>
+              <tr className="border-t">
+                <td className="p-4 bg-gray-50"></td>
+                {compareList.map(seed => (
+                  <td key={seed.id} className="p-4 text-center">
+                    <button
+                      onClick={() => {
+                        setSelectedSeed(seed);
+                        setActiveTab('details');
+                      }}
+                      className="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 w-full"
+                    >
+                      View Details
+                    </button>
+                  </td>
+                ))}
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+
+  // Cart Page
+  const CartPage = () => (
+    <div className="space-y-6">
+      <h2 className="text-3xl font-bold">Shopping Cart</h2>
+      
+      {cartItems.length === 0 ? (
+        <div className="text-center py-12 bg-white rounded-xl">
+          <div className="text-6xl mb-4">🛒</div>
+          <p className="text-xl text-gray-600 mb-4">Your cart is empty</p>
+          <button
+            onClick={() => setActiveTab('browse')}
+            className="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700"
+          >
+            Browse Seeds
+          </button>
+        </div>
+      ) : (
+        <div className="grid md:grid-cols-3 gap-6">
+          <div className="md:col-span-2 space-y-4">
+            {cartItems.map(item => (
+              <div key={item.id} className="bg-white rounded-xl shadow-md p-6 flex gap-6">
+                <div className="bg-gradient-to-br from-green-100 to-green-200 p-6 rounded-lg flex items-center justify-center">
+                  <div className="text-5xl">{item.image}</div>
+                </div>
+                
+                <div className="flex-1">
+                  <h3 className="text-xl font-bold mb-2">{item.name}</h3>
+                  <div className="text-sm text-gray-600 mb-2">
+                    <MapPin size={14} className="inline mr-1" />
+                    {item.region} • {item.seller}
+                  </div>
+                  <div className="flex items-baseline gap-2">
+                    <span className="text-2xl font-bold text-green-600">₹{item.price}</span>
+                    <span className="text-sm text-gray-500">per kg</span>
+                  </div>
+                </div>
+
+                <button
+                  onClick={() => setCartItems(cartItems.filter(i => i.id !== item.id))}
+                  className="text-red-600 hover:text-red-700 px-4"
+                >
+                  Remove
+                </button>
+              </div>
+            ))}
+          </div>
+
+          <div className="bg-white rounded-xl shadow-md p-6 h-fit sticky top-6">
+            <h3 className="text-xl font-bold mb-4">Order Summary</h3>
+            <div className="space-y-3 mb-4">
+              <div className="flex justify-between">
+                <span className="text-gray-600">Items ({cartItems.length})</span>
+                <span className="font-semibold">
+                  ₹{cartItems.reduce((sum, item) => sum + item.price, 0)}
+                </span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-gray-600">Platform Fee (2%)</span>
+                <span className="font-semibold">
+                  ₹{Math.round(cartItems.reduce((sum, item) => sum + item.price, 0) * 0.02)}
+                </span>
+              </div>
+              <div className="border-t pt-3 flex justify-between text-lg">
+                <span className="font-bold">Total</span>
+                <span className="font-bold text-green-600">
+                  ₹{Math.round(cartItems.reduce((sum, item) => sum + item.price, 0) * 1.02)}
+                </span>
+              </div>
+            </div>
+            <button className="w-full bg-orange-600 text-white py-3 rounded-lg hover:bg-orange-700 font-semibold">
+              Proceed to Checkout
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+
+  return (
+    <div className="min-h-screen bg-gray-50">
+      {/* Contact Modal */}
+      {showContactModal && selectedSeed && (
+        <ContactModal 
+          seed={selectedSeed} 
+          onClose={() => {
+            setShowContactModal(false);
+            setContactMessage('');
+          }} 
+        />
+      )}
+
+      {/* Add/Edit Seed Form Modal */}
+      {showAddSeedForm && <AddSeedFormModal />}
+
+      {/* Header */}
+      <header className="bg-white shadow-md sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto px-6 py-4">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-3 cursor-pointer" onClick={() => setActiveTab('home')}>
+              <Sprout className="text-green-600" size={32} />
+              <div>
+                <h1 className="text-2xl font-bold text-green-800">Seedify</h1>
+                <p className="text-xs text-gray-600">Smart Seed Availability Platform</p>
+              </div>
+            </div>
+            
+            <nav className="flex gap-6">
+              <button
+                onClick={() => setActiveTab('home')}
+                className={`font-semibold transition-colors ${
+                  activeTab === 'home' ? 'text-green-600' : 'text-gray-600 hover:text-green-600'
+                }`}
+              >
+                Home
+              </button>
+              <button
+                onClick={() => setActiveTab('browse')}
+                className={`font-semibold transition-colors ${
+                  activeTab === 'browse' ? 'text-green-600' : 'text-gray-600 hover:text-green-600'
+                }`}
+              >
+                Browse Seeds
+              </button>
+              <button
+                onClick={() => setActiveTab('compare')}
+                className={`font-semibold transition-colors relative ${
+                  activeTab === 'compare' ? 'text-green-600' : 'text-gray-600 hover:text-green-600'
+                }`}
+              >
+                Compare
+                {compareList.length > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-blue-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
+                    {compareList.length}
+                  </span>
+                )}
+              </button>
+              <button
+                onClick={() => setActiveTab('seller-dashboard')}
+                className={`font-semibold transition-colors ${
+                  activeTab === 'seller-dashboard' ? 'text-green-600' : 'text-gray-600 hover:text-green-600'
+                }`}
+              >
+                Sell Seeds
+              </button>
+              <button
+                onClick={() => setActiveTab('cart')}
+                className={`font-semibold transition-colors relative ${
+                  activeTab === 'cart' ? 'text-green-600' : 'text-gray-600 hover:text-green-600'
+                }`}
+              >
+                <ShoppingCart size={20} className="inline mr-1" />
+                Cart
+                {cartItems.length > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-orange-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
+                    {cartItems.length}
+                  </span>
+                )}
+              </button>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      {/* Main Content */}
+      <main className="max-w-7xl mx-auto px-6 py-8">
+        {activeTab === 'home' && <HomePage />}
+        {activeTab === 'browse' && <BrowsePage />}
+        {activeTab === 'details' && <DetailsPage />}
+        {activeTab === 'compare' && <ComparePage />}
+        {activeTab === 'cart' && <CartPage />}
+        {activeTab === 'seller-dashboard' && <SellerDashboard />}
+      </main>
+
+      {/* Footer */}
+      <footer className="bg-gray-800 text-white mt-16">
+        <div className="max-w-7xl mx-auto px-6 py-8">
+          <div className="grid md:grid-cols-4 gap-8 mb-6">
+            <div>
+              <div className="flex items-center gap-2 mb-3">
+                <Sprout size={24} />
+                <span className="text-xl font-bold">Seedify</span>
+              </div>
+              <p className="text-gray-400 text-sm">
+                Empowering farmers with knowledge, accessibility, and trust
+              </p>
+            </div>
+            <div>
+              <h4 className="font-bold mb-3">Platform</h4>
+              <ul className="space-y-2 text-sm text-gray-400">
+                <li>Browse Seeds</li>
+                <li>Compare</li>
+                <li>Seller Dashboard</li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-bold mb-3">Support</h4>
+              <ul className="space-y-2 text-sm text-gray-400">
+                <li>Help Center</li>
+                <li>Contact Us</li>
+                <li>FAQs</li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-bold mb-3">Developed By</h4>
+              <ul className="space-y-2 text-sm text-gray-400">
+                <li>Codecrafters Team</li>
+                <li>Vishwa Pranav D</li>
+                <li>Kavinprasath S</li>
+                <li>Yogananth P N</li>
+                <li>Gokulnaath RR</li>
+              </ul>
+            </div>
+          </div>
+          <div className="border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+            <p>© 2024 Seedify - Smart Seed Availability Platform. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default SeedifyApp;
